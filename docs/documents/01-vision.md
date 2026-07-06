@@ -38,16 +38,17 @@ Funciona como una plataforma web basada en Next.js y convex que permite:
 
 ## Usuarios
 
-- **Dueño / Administrador de cadena:** Define menús, precios y
+- **Administrador:** Define menús, precios y
   horarios. Monitorea en tiempo real por sucursal o local asignado (pedidos activos,
   reservas del día, ocupación). 
-- **Encargado de sucursal:** Responsable de la operación diaria del local
+- **Encargado de local:** Responsable de la operación diaria del local
   asignado. Confirma o rechaza reservas, gestiona la disponibilidad de mesas,
   supervisa la cola de pedidos hacia cocina y atiende el chat con clientes
-  cuando el mesero escala una consulta.
-- **Mesero / staff:** Toma pedidos en mesa usando la app (el cliente
-  también puede escanear QR y pedir directamente). Marca ítems entregados,
-  resuelve dudas rápidas vía chat si el cliente envía un mensaje.
+  cuando el staff escala una consulta.
+- **Staff:** Toma pedidos en mesa usando la app (el cliente
+  también puede escanear QR y pedir directamente). Marca ítems como preparados
+  o entregados según su función en el local. Resuelve dudas rápidas por chat 
+  si el cliente escribe.
 - **Cliente:** Explora el menú digital, hace pedidos para consumo en
   local o recogida, reserva mesa y chatea con el restaurante.
   Espera inmediatez y claridad (confirmación de su reserva, estado de su
@@ -61,7 +62,7 @@ Funciona como una plataforma web basada en Next.js y convex que permite:
    gestionan centralizadamente y cada sucursal los hereda, con capacidad de
    sobrescribir. Esto evita discrepancias entre el menú online y el real.
 3. **Acceso basado en roles:** La interfaz y funcionalidades se
-   adaptan estrictamente al perfil del usuario (dueño, gerente, mesero,
+   adaptan estrictamente al perfil del usuario (administrador, gerente, staff,
    cliente), mostrando solo la información y acciones necesarias
    para su tarea.
 4. **Automatización de comunicaciones:** Las notificaciones transaccionales
