@@ -40,9 +40,9 @@ Funciona registrando productos con su existencia actual; cada movimiento (entrad
 
 ## Métricas de éxito
 
-- **Latencia de actualización de existencia:** tiempo entre que se registra un movimiento y que la existencia reflejada en el sistema queda actualizada. Debe ser prácticamente instantáneo (segundos, no minutos).
-- **Tasa de alertas correctas:** de los productos que cruzan su umbral mínimo, el porcentaje que efectivamente generó una alerta (target: 100%, ya que un umbral cruzado sin alerta es una falla del propósito central del sistema).
-- **Consistencia ante duplicados:** número de casos donde un evento de movimiento procesado más de una vez alteró incorrectamente la existencia (target: 0).
+- **Latencia de actualización de existencia:** tiempo entre que se registra un movimiento y que la existencia reflejada en el sistema queda actualizada. Debe ser prácticamente instantáneo.
+- **Tasa de alertas correctas:** de los productos que cruzan su umbral mínimo, el porcentaje que efectivamente generó una alerta 
+- **Consistencia ante duplicados:** número de casos donde un evento de movimiento procesado más de una vez alteró incorrectamente la existencia.
 
 ## Stack / Constraints técnicos
 
